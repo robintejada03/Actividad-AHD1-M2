@@ -1,0 +1,168 @@
+body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial;
+  background-color: #73BFBB;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenedor {
+  flex: 1;
+  padding: 40px;
+}
+
+.titulo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.contacto {
+  background-color: #2364AA;
+  padding: 40px 20px;
+  text-align: center;
+}
+.contacto form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.contacto input,
+.contacto textarea {
+  border-radius: 8px;
+  border: none;
+  padding: 15px;
+  font-size: 16px;
+}
+.contacto input {
+  width: 220px;
+}
+.contacto textarea {
+  width: 250px;
+  height: 60px;
+  resize: none;
+}
+.contacto button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.contacto button:hover {
+  background-color: #3DA5D9;
+}
+
+footer {
+  background-color: #3DA5D9;
+  text-align: center;
+}
+
+.header {
+  background-color: #3DA5D9;
+}
+.header .navbar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 20px;
+}
+.header .navbar .logo {
+  color: #fff;
+}
+.header .navbar .menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.header .navbar .menu a {
+  color: #fff;
+  text-decoration: none;
+}
+.header .navbar .menu-btn {
+  display: none;
+}
+
+.hero {
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #2364AA;
+  color: #fff;
+  text-align: center;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 1440px) {
+  .grid-proyectos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .grid-proyectos {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 480px) {
+  .grid-proyectos {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgb(56, 53, 53);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card .card-body {
+  padding: 20px;
+}
+.card h3 {
+  color: #EA7317;
+}
+.card p {
+  color: #2364AA;
+}
+.card a {
+  background-color: #73BFBB;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 20px;
+}
+.card a:hover {
+  background-color: #2364AA;
+}
+.card .tecnologias {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.card .tecnologias span {
+  background-color: #3DA5D9;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+}
+
+/*# sourceMappingURL=styles.css.map */
